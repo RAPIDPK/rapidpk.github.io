@@ -157,6 +157,9 @@
       text-decoration: underline;
     }
 
+    a.card-link { display: block; color: inherit; font-weight: normal; text-decoration: none; }
+    .card a.card-link:hover, a.card-link:hover { text-decoration: none; }
+
     /* FOOTER */
     footer {
       background: #222;
@@ -214,23 +217,26 @@
   </p>
 
   <div class="cards">
-    <div class="card">
+    <a class="card card-link" href="thrombosis.html">
       <div class="icon">🩸</div>
       <h3>Thrombosis & Haemostasis</h3>
       <p>Anticoagulants, exposure variability, and precision dosing.</p>
-    </div>
+      <p class="small" style="margin-top:10px; color:#8A0F1A; font-weight:600;">View papers →</p>
+    </a>
 
-    <div class="card">
+    <a class="card card-link" href="oncology.html">
       <div class="icon">🧬</div>
       <h3>Oncology</h3>
       <p>PK-guided therapy, toxicity risk, and dosing optimisation.</p>
-    </div>
+      <p class="small" style="margin-top:10px; color:#8A0F1A; font-weight:600;">View papers →</p>
+    </a>
 
-    <div class="card">
+    <a class="card card-link" href="antiinfectives.html">
       <div class="icon">🦠</div>
       <h3>Antiinfectives</h3>
       <p>Model-informed antimicrobial and antifungal dosing in complex patients.</p>
-    </div>
+      <p class="small" style="margin-top:10px; color:#8A0F1A; font-weight:600;">View papers →</p>
+    </a>
   </div>
 </section>
 
@@ -238,7 +244,7 @@
   <h2>What we bring</h2>
 
   <div class="cards">
-    <div class="card">
+    <a class="card card-link" href="modelling.html">
       <div class="icon">📈</div>
       <h3>Computational Modelling</h3>
       <p>
@@ -248,9 +254,10 @@
       <p class="small" style="margin-top:10px; border-top:1px solid #eee; padding-top:8px;">
         Model-informed decisions grounded in real clinical data.
       </p>
-    </div>
+      <p class="small" style="margin-top:10px; color:#8A0F1A; font-weight:600;">View papers →</p>
+    </a>
 
-    <div class="card">
+    <a class="card card-link" href="pharmacogenetics.html">
       <div class="icon">🧬</div>
       <h3>Pharmacogenetics</h3>
       <p>
@@ -260,9 +267,10 @@
       <p class="small" style="margin-top:10px; border-top:1px solid #eee; padding-top:8px;">
         Translating genotype into clinically meaningful dosing insights.
       </p>
-    </div>
+      <p class="small" style="margin-top:10px; color:#8A0F1A; font-weight:600;">View papers →</p>
+    </a>
 
-    <div class="card">
+    <a class="card card-link" href="assay.html">
       <div class="icon">🧪</div>
       <h3>Assay-Linked Research</h3>
       <p>
@@ -272,7 +280,8 @@
       <p class="small" style="margin-top:10px; border-top:1px solid #eee; padding-top:8px;">
         Linking measured exposure to models and clinical outcomes.
       </p>
-    </div>
+      <p class="small" style="margin-top:10px; color:#8A0F1A; font-weight:600;">View papers →</p>
+    </a>
   </div>
 </section>
 

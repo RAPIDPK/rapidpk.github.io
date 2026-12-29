@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pharmacogenetics - RAPID</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Internal styles for immediate consistency */
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      margin: 0;
+      background: #fafafa;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    .site-header {
+      background: #8A0F1A;
+      color: white;
+      padding: 14px 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-link { display: inline-block; }
+
+    .logo {
+      height: 54px;
+      width: auto;
+      background: white;
+      border-radius: 8px;
+      padding: 4px;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0.2px;
+    }
+
+    .brand-text p {
+      margin: 4px 0 0 0;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    /* NAVIGATION */
+    .nav {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .nav a:hover { text-decoration: underline; }
+
+    /* LAYOUT CONTAINERS */
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      color: #8A0F1A;
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+
+    .small {
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      text-align: center;
+      background: white;
+      border-bottom: 1px solid #eee;
+      padding: 60px 20px;
+    }
+    .hero h2 {
+      font-size: 2.2rem;
+      color: #333;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* CARD GRID SYSTEM */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      border: 1px solid #eee;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease;
+      height: 100%;
+      box-sizing: border-box;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin: 12px 0 8px 0;
+      color: #8A0F1A;
+      font-size: 1.2rem;
+    }
+
+    .icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    /* LINKS */
+    .card a {
+      color: #8A0F1A;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #222;
+      color: #ccc;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+
+    /* MOBILE RESPONSIVENESS */
+    @media (max-width: 900px) {
+      .cards { grid-template-columns: 1fr; }
+      .brand-text h1 { font-size: 22px; }
+      .hero h2 { font-size: 1.8rem; }
+      section { padding: 30px 18px; }
+    }
+  </style>
+  <style>
+    .paper { display: flex; gap: 20px; align-items: flex-start; background: white; border: 1px solid #eee; border-radius: 12px; padding: 18px; margin-bottom: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .paper img { width: 150px; height: auto; flex: none; border: 1px solid #ddd; border-radius: 6px; }
+    .paper h3 { margin: 0 0 8px; font-size: 1.1rem; line-height: 1.4; }
+    .paper h3 a { color: #8A0F1A; text-decoration: none; }
+    .paper h3 a:hover { text-decoration: underline; }
+    .paper p { margin: 0; color: #666; font-style: italic; }
+    @media (max-width: 600px) { .paper img { width: 90px; } }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">
+    <a href="index.html" class="brand-link">
+      <img src="logo.png" alt="RAPID logo" class="logo">
+    </a>
+    <div class="brand-text">
+      <h1>Pharmacogenetics</h1>
+      <p>Related publications</p>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="people.html">People</a>
+    <a href="activities.html">Activities</a>
+    <a href="publications.html">Publications</a>
+    <a href="collaborate.html">Collaborate</a>
+  </nav>
+</header>
+
+<section>
+  <h2>🧬 Pharmacogenetics</h2>
+  <article class="paper">
+    <img src="papers/p35.jpg" alt="First page of: Population pharmacokinetic model of intravenous immunoglobulin in patients treated for various immune system disorders" loading="lazy">
+    <div>
+      <h3><a href="https://doi.org/10.1016/j.clinthera.2024.09.018" target="_blank" rel="noopener">Population pharmacokinetic model of intravenous immunoglobulin in patients treated for various immune system disorders</a></h3>
+      <p>Clin Ther · 2024</p>
+    </div>
+  </article>
+  <article class="paper">
+    <img src="papers/p34.jpg" alt="First page of: A systematic review of single nucleotide polymorphisms affecting allopurinol pharmacokinetics and serum uric acid level" loading="lazy">
+    <div>
+      <h3><a href="https://doi.org/10.1080/14622416.2024.2403969" target="_blank" rel="noopener">A systematic review of single nucleotide polymorphisms affecting allopurinol pharmacokinetics and serum uric acid level</a></h3>
+      <p>Pharmacogenomics · 2024</p>
+    </div>
+  </article>
+  <article class="paper">
+    <img src="papers/p16.jpg" alt="First page of: Adverse drug reactions of antihypertensives and CYP3A5*3 polymorphism among chronic kidney disease patients" loading="lazy">
+    <div>
+      <h3><a href="https://doi.org/10.3389/fphar.2022.848804" target="_blank" rel="noopener">Adverse drug reactions of antihypertensives and <i>CYP3A5*3</i> polymorphism among chronic kidney disease patients</a></h3>
+      <p>Front Pharmacol · 2022</p>
+      <p><a href="papers/p16.pdf" target="_blank">Full paper (PDF)</a> · CC BY 4.0</p>
+    </div>
+  </article>
+  <article class="paper">
+    <img src="papers/p11.jpg" alt="First page of: Effects of CYP3A5 polymorphism on rapid progression of chronic kidney disease: a prospective, multicentre study" loading="lazy">
+    <div>
+      <h3><a href="https://doi.org/10.3390/jpm11040252" target="_blank" rel="noopener">Effects of CYP3A5 polymorphism on rapid progression of chronic kidney disease: a prospective, multicentre study</a></h3>
+      <p>J Pers Med · 2021</p>
+      <p><a href="papers/p11.pdf" target="_blank">Full paper (PDF)</a> · CC BY 4.0</p>
+    </div>
+  </article>
+  <article class="paper">
+    <img src="papers/p10.jpg" alt="First page of: Population pharmacokinetic modelling of intravenous immunoglobulin in patients with predominantly antibody deficiencies" loading="lazy">
+    <div>
+      <h3><a href="https://doi.org/10.1111/bcp.14712" target="_blank" rel="noopener">Population pharmacokinetic modelling of intravenous immunoglobulin in patients with predominantly antibody deficiencies</a></h3>
+      <p>Br J Clin Pharmacol · 2021</p>
+    </div>
+  </article>
+  <article class="paper">
+    <img src="papers/p6.jpg" alt="First page of: Effects of CST3 gene G73A polymorphism on cystatin C in a prospective multiethnic cohort study" loading="lazy">
+    <div>
+      <h3><a href="https://doi.org/10.1159/000505296" target="_blank" rel="noopener">Effects of CST3 gene G73A polymorphism on cystatin C in a prospective multiethnic cohort study</a></h3>
+      <p>Nephron · 2020</p>
+    </div>
+  </article>
+  <article class="paper">
+    <img src="papers/p3.jpg" alt="First page of: Influence of genotype on warfarin maintenance dose predictions produced using a Bayesian dose individualization tool" loading="lazy">
+    <div>
+      <h3><a href="https://doi.org/10.1097/ftd.0000000000000347" target="_blank" rel="noopener">Influence of genotype on warfarin maintenance dose predictions produced using a Bayesian dose individualization tool</a></h3>
+      <p>Ther Drug Monit · 2016</p>
+    </div>
+  </article>
+  <p><a href="index.html">← Back to home</a></p>
+</section>
+
+<footer>
+  Centre for Quality Management of Medicines, Faculty of Pharmacy UKM
+</footer>
+
+</body>
+</html>

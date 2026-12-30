@@ -176,13 +176,13 @@
     }
   </style>
   <style>
-    .papers { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; margin-bottom: 24px; }
-    .paper { display: flex; flex-direction: column; background: white; border: 1px solid #eee; border-radius: 12px; padding: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
-    .paper img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 12px; }
-    .paper h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.4; }
-    .paper h3 a { color: #8A0F1A; text-decoration: none; }
-    .paper h3 a:hover { text-decoration: underline; }
-    .paper p { margin: 0 0 4px; color: #666; font-style: italic; font-size: 0.9rem; }
+    .drugs { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin-bottom: 24px; align-items: start; }
+    .drug { background: white; border: 1px solid #eee; border-radius: 12px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .drug h3 { margin: 0 0 12px; color: #8A0F1A; font-size: 1.15rem; line-height: 1.3; }
+    .drug ul { margin: 0; padding-left: 18px; }
+    .drug li { margin-bottom: 12px; line-height: 1.45; }
+    .drug li span { font-size: 0.85rem; color: #666; }
+    .drug a { color: #8A0F1A; }
   </style>
 </head>
 <body>
@@ -194,7 +194,7 @@
     </a>
     <div class="brand-text">
       <h1>Antiinfectives</h1>
-      <p>Related publications</p>
+      <p>Drugs we work on</p>
     </div>
   </div>
 
@@ -210,42 +210,26 @@
 
 <section>
   <h2>🦠 Antiinfectives</h2>
-  <div class="papers">
-  <article class="paper">
-    <img src="papers/p46.jpg" alt="First page of: Treatment outcomes in methicillin-resistant Staphylococcus aureus bacteraemia patients receiving vancomycin" loading="lazy">
-    <div>
-      <h3><a href="https://doi.org/10.1136/ejhpharm-2025-004716" target="_blank" rel="noopener">Treatment outcomes in methicillin-resistant <i>Staphylococcus aureus</i> bacteraemia patients receiving vancomycin</a></h3>
-      <p>Eur J Hosp Pharm · 2026</p>
-    </div>
+  <div class="drugs">
+  <article class="drug">
+    <h3>Amikacin</h3>
+    <ul>
+      <li>Clearance, volume of distribution and target attainment in critically ill children<br><span><a href="https://doi.org/10.1007/s00431-026-06948-w" target="_blank" rel="noopener" title="Amikacin pharmacokinetics, target attainment, and predictors in critically ill children: a retrospective cohort">Paper, 2026</a> · <a href="papers/p42.pdf" target="_blank">PDF</a></span></li>
+      <li>Review of population pharmacokinetic models in children<br><span><a href="https://doi.org/10.1007/s13318-026-01019-9" target="_blank" rel="noopener" title="Population pharmacokinetics of amikacin in non-neonatal pediatric patients: a scoping review">Paper, 2026</a></span></li>
+    </ul>
   </article>
-  <article class="paper">
-    <img src="papers/p44.jpg" alt="First page of: Population pharmacokinetics of amikacin in non-neonatal pediatric patients: a scoping review" loading="lazy">
-    <div>
-      <h3><a href="https://doi.org/10.1007/s13318-026-01019-9" target="_blank" rel="noopener">Population pharmacokinetics of amikacin in non-neonatal pediatric patients: a scoping review</a></h3>
-      <p>Eur J Drug Metab Pharmacokinet · 2026</p>
-    </div>
+  <article class="drug">
+    <h3>Vancomycin</h3>
+    <ul>
+      <li>AUC/MIC target attainment and mortality in MRSA bacteraemia<br><span><a href="https://doi.org/10.1136/ejhpharm-2025-004716" target="_blank" rel="noopener" title="Treatment outcomes in methicillin-resistant <i>Staphylococcus aureus</i> bacteraemia patients receiving vancomycin">Paper, 2026</a></span></li>
+      <li>Cystatin C or creatinine for predicting clearance (meta-analysis)<br><span><a href="https://doi.org/10.3346/jkms.2020.35.e306" target="_blank" rel="noopener" title="A meta-analysis on the performance of cystatin C- versus creatinine-based eGFR equations in predicting vancomycin clearance">Paper, 2020</a></span></li>
+    </ul>
   </article>
-  <article class="paper">
-    <img src="papers/p42.jpg" alt="First page of: Amikacin pharmacokinetics, target attainment, and predictors in critically ill children: a retrospective cohort" loading="lazy">
-    <div>
-      <h3><a href="https://doi.org/10.1007/s00431-026-06948-w" target="_blank" rel="noopener">Amikacin pharmacokinetics, target attainment, and predictors in critically ill children: a retrospective cohort</a></h3>
-      <p>Eur J Pediatr · 2026</p>
-      <p><a href="papers/p42.pdf" target="_blank">Full paper (PDF)</a> · CC BY-NC-ND 4.0</p>
-    </div>
-  </article>
-  <article class="paper">
-    <img src="papers/p33.jpg" alt="First page of: Therapeutic drug monitoring-guided piperacillin dosing in critically ill patients undergoing continuous renal replacement therapy: a systematic review" loading="lazy">
-    <div>
-      <h3><a href="https://doi.org/10.1093/jac/dkae332" target="_blank" rel="noopener">Therapeutic drug monitoring-guided piperacillin dosing in critically ill patients undergoing continuous renal replacement therapy: a systematic review</a></h3>
-      <p>J Antimicrob Chemother · 2024</p>
-    </div>
-  </article>
-  <article class="paper">
-    <img src="papers/p8.jpg" alt="First page of: A meta-analysis on the performance of cystatin C- versus creatinine-based eGFR equations in predicting vancomycin clearance" loading="lazy">
-    <div>
-      <h3><a href="https://doi.org/10.3346/jkms.2020.35.e306" target="_blank" rel="noopener">A meta-analysis on the performance of cystatin C- versus creatinine-based eGFR equations in predicting vancomycin clearance</a></h3>
-      <p>J Korean Med Sci · 2020</p>
-    </div>
+  <article class="drug">
+    <h3>Piperacillin</h3>
+    <ul>
+      <li>Review of concentration-guided dosing during continuous renal replacement therapy<br><span><a href="https://doi.org/10.1093/jac/dkae332" target="_blank" rel="noopener" title="Therapeutic drug monitoring-guided piperacillin dosing in critically ill patients undergoing continuous renal replacement therapy: a systematic review">Paper, 2024</a></span></li>
+    </ul>
   </article>
   </div>
   <p><a href="index.html">← Back to home</a></p>
